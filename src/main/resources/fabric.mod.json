@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "femboy_fps_booster",
+  "version": "${version}",
+  "name": "Femboy FPS Booster",
+  "description": "A simple FPS limit selector opened with Z, with a configured value shown in the F3 debug screen.",
+  "authors": ["Femboy Visuals"],
+  "environment": "client",
+  "entrypoints": { "client": ["dev.femboyfps.FemboyFpsClient"] },
+  "mixins": ["femboy_fps_booster.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
